@@ -9,18 +9,11 @@
 
 * {
     box-sizing: border-box;
+    background-color: #04AA6D;
 }
 
-body {
+p, a, h1 {
     background-color: white;
     font-family: Times New Roman, serif;
     padding: 10px;
-    background: #04AA6D;
-}
-
-.header {
-    background-color: white;
-    padding: 30px;
-    text-align: center;
-    background: white;
 }
