@@ -10,10 +10,14 @@
 * {
     box-sizing: border-box;
     background-color: #04AA6D;
+    font-family: Times New Roman, serif;
 }
 
-p, a, h1 {
+h1, p {
     background-color: white;
-    font-family: Times New Roman, serif;
     padding: 10px;
+}
+
+a {
+    background-color: white;
 }
