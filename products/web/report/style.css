@@ -13,7 +13,13 @@
     font-family: Times New Roman, serif;
 }
 
-h1, p {
+h1 {
+    background-color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+p {
     background-color: white;
     padding: 10px;
 }
@@ -26,6 +32,8 @@ a {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 10px;
+  justify-items: center;
+  text-align: center;
 }
 
 .imgrow figure {
